@@ -1,0 +1,1 @@
+C:\Users\spconstantino\source\repos\react-test\react-test.client\obj\Debug\react-test.client.esproj.CoreCompileInputs.cache

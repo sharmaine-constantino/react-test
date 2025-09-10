@@ -1,0 +1,6 @@
+@react_test.Server_HostAddress = http://localhost:5023
+
+GET {{react_test.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
